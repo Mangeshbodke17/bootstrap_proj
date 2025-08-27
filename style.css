@@ -1,0 +1,10 @@
+
+#section-2 {
+  height: 100vh; /* force full screen section */
+  overflow: hidden; /* prevent extra scroll */
+}
+
+#section-2 .carousel-item img {
+  height: 100vh;        /* match viewport */
+  object-fit: cover;    /* crop to fill */
+}
